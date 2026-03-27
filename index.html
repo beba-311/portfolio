@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Barah Ayman Mesry</title>
+
+<!-- Icons -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial;
+    background: #0f172a;
+    color: white;
+}
+
+/* Fade Animation */
+.fade-in {
+    opacity: 0;
+    transform: translateY(20px);
+    animation: fadeIn 1s forwards;
+}
+
+@keyframes fadeIn {
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Header */
+header {
+    text-align: center;
+    padding: 40px 20px;
+    background: #1e293b;
+}
+
+header img {
+    width: 130px;
+    height: 130px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid #38bdf8;
+    animation: fadeIn 1.5s ease;
+}
+
+header h1 {
+    margin: 15px 0 5px;
+}
+
+header p {
+    color: #94a3b8;
+}
+
+/* CV Button */
+.cv-btn {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 10px 20px;
+    background: #38bdf8;
+    color: black;
+    border-radius: 20px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.cv-btn:hover {
+    background: white;
+}
+
+/* Sections */
+section {
+    padding: 30px 20px;
+    max-width: 900px;
+    margin: auto;
+}
+
+h2 {
+    border-bottom: 2px solid #38bdf8;
+    padding-bottom: 5px;
+}
+
+/* Skills */
+.skills span {
+    display: inline-block;
+    background: #38bdf8;
+    color: black;
+    padding: 8px 12px;
+    margin: 5px;
+    border-radius: 20px;
+}
+
+/* Project */
+.project {
+    background: #1e293b;
+    padding: 15px;
+    border-radius: 10px;
+    margin-top: 10px;
+    transition: transform 0.3s;
+}
+
+.project:hover {
+    transform: scale(1.03);
+}
+
+/* Contact */
+.contact-icons {
+    text-align: center;
+    margin-top: 20px;
+}
+
+.contact-icons a {
+    color: white;
+    font-size: 22px;
+    margin: 10px;
+    transition: 0.3s;
+}
+
+.contact-icons a:hover {
+    color: #38bdf8;
+    transform: scale(1.2);
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+    header h1 {
+        font-size: 24px;
+    }
+
+    header img {
+        width: 100px;
+        height: 100px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header class="fade-in">
+    <img src="your-photo.jpg" alt="Barah">
+    <h1>Barah Ayman Mesry</h1>
+    <p>Data Analyst | SQL | Python | Data Science | Second Year Student</p>
+
+    <!-- CV Button -->
+    <br>
+    <a href="cv.pdf" download class="cv-btn">
+        <i class="fas fa-download"></i> Download CV
+    </a>
+</header>
+
+<section class="fade-in">
+    <h2>About Me</h2>
+    <p>
+        I am a second-year student passionate about Data Science and Data Analysis.
+        I have experience in SQL, Python, and data cleaning. I enjoy analyzing data
+        and building models to solve real-world problems.
+    </p>
+</section>
+
+<section class="fade-in">
+    <h2>Skills</h2>
+    <div class="skills">
+        <span>SQL</span>
+        <span>Python</span>
+        <span>Excel</span>
+        <span>Data Visualization</span>
+        <span>Data Cleaning</span>
+        <span>Data Science</span>
+        <span>ELT</span>
+    </div>
+</section>
+
+<section class="fade-in">
+    <h2>Projects</h2>
+    <div class="project">
+        <h3>House Price Prediction</h3>
+        <p>
+            Built a machine learning model to predict house prices using Python.
+            Worked on data cleaning, feature selection, and model evaluation.
+        </p>
+    </div>
+</section>
+
+<section class="fade-in">
+    <h2>Contact</h2>
+
+    <div class="contact-icons">
+        <!-- Phone -->
+        <a href="tel:+201097621029"><i class="fas fa-phone"></i></a>
+
+        <!-- Email -->
+        <a href="mailto:your@email.com"><i class="fas fa-envelope"></i></a>
+
+        <!-- LinkedIn -->
+        <a href="https://www.linkedin.com/in/barah-ayman-364205327" target="_blank">
+            <i class="fab fa-linkedin"></i>
+        </a>
+    </div>
+
+</section>
+
+</body>
+</html>
